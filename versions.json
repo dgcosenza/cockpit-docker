@@ -1,0 +1,30 @@
+{
+  "image": "dgcosenza/cockpit",
+  "upstream_name": "cockpit-project/cockpit",
+  "upstream_license": "LGPL-2.1-or-later",
+  "packaging_license": "MIT",
+  "upstream_version": "375",
+  "upstream_commit": "eef5145fe0caaf1a312ec8f3b5d300fb8a242a0b",
+  "changelog_version": "375",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "sizes_mb": {},
+  "signed": true,
+  "slsa_provenance": true,
+  "components": {
+    "Cockpit": "375",
+    "Cockpit Commit": "eef5145fe0caaf1a312ec8f3b5d300fb8a242a0b",
+    "Base OS": "Debian 13 (trixie-slim)"
+  },
+  "base_image": "debian:trixie-slim",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
+  "debian_version": "13",
+  "build_date": "2026-12-27",
+  "built_at_utc": "",
+  "image_digest": "",
+  "ghcr_digest": "",
+  "fixable_critical_high": 0,
+  "unfixed_cves": []
+}

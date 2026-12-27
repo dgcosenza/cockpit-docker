@@ -1,0 +1,25 @@
+#!/usr/bin/python3
+"""Zero-dependency HTTP healthcheck for Cockpit Web Service (cockpit-ws)."""
+import json
+import os
+import sys
+import urllib.request
+
+
+def main() -> int:
+    port = os.environ.get("COCKPIT_PORT", "9090").strip() or "9090"
+    url = f"http://127.0.0.1:{port}/ping"
+    try:
+        with urllib.request.urlopen(url, timeout=3) as resp:
+            if resp.status != 200:
+                return 1
+            payload = json.loads(resp.read().decode("utf-8"))
+            if payload.get("service") != "cockpit":
+                return 1
+    except Exception:
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

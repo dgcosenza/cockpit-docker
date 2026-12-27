@@ -1,0 +1,21 @@
+services:
+  cockpit:
+    image: dgcosenza/cockpit:latest
+    container_name: cockpit-ws
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=32m
+      - /run:noexec,nosuid,size=16m
+    ports:
+      - "127.0.0.1:9090:9090"
+    environment:
+      TZ: UTC
+    # Optional: mount a custom cockpit.conf, known_hosts, or SSH keys read-only:
+    # volumes:
+    #   - ./cockpit.conf:/etc/cockpit/cockpit.conf:ro
+    #   - ./known_hosts:/etc/ssh/ssh_known_hosts:ro
