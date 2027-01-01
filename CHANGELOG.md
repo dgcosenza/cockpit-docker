@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/cockpit` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [375] - 2027-01-01
+
+### Automated Daily Build
+- Verified components: Cockpit `375`, Cockpit Commit `eef5145fe0ca`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (37 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/cockpit@sha256:58e52878bbf3bfca110260e07dddb0da0eec4377bd4ffff94977d14324f0a032` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [375] - 2026-12-31
 
 ### Automated Daily Build
