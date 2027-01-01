@@ -1,1 +1,1 @@
-Hardened multi-arch Cockpit Web Service (cockpit-ws) bastion on Debian 13 (rootless, 0 CVEs).
+Web Linux server admin bastion (cockpit-ws) managing hosts over SSH. Rootless Debian 13, 0 CVEs.
