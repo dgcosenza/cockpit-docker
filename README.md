@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (DevOps, Git & Tooling):** Web-based Linux server administration bastion (cockpit-ws) that connects over SSH to manage systemd services, logs, storage, networking, and terminals across remote hosts.
+
 A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Cockpit Web Service (`cockpit-ws`)](https://cockpit-project.org/), the web-based graphical administration console for Linux servers. Compiled natively from official SHA-256 verified `cockpit-project/cockpit` source tarballs with `cockpit-ws`, `cockpit-tls`, `cockpit-certificate-ensure`, OpenSSH client, and `cockpit.beiboot` (`cockpit-bridge`) so the container acts as a lean, rootless SSH bastion for managing remote Linux hosts. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/cockpit`](https://hub.docker.com/r/dgcosenza/cockpit)
